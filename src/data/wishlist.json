@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T20:58:32.015Z",
+  "fetchedAt": "2026-12-07T21:33:21.306Z",
   "items": [
     {
       "packageName": "transformers",
@@ -10,9 +10,9 @@
       "pypiUrl": "https://pypi.org/project/transformers/",
       "githubUrl": "https://github.com/huggingface/transformers",
       "downloads": {
-        "lastDay": 2950176,
-        "lastWeek": 26135678,
-        "lastMonth": 118026000
+        "lastDay": 2961174,
+        "lastWeek": 29089913,
+        "lastMonth": 116406659
       },
       "voteCount": 0
     },
@@ -25,9 +25,9 @@
       "pypiUrl": "https://pypi.org/project/matplotlib/",
       "githubUrl": "https://github.com/matplotlib/matplotlib",
       "downloads": {
-        "lastDay": 4784967,
-        "lastWeek": 47562130,
-        "lastMonth": 200562487
+        "lastDay": 5252589,
+        "lastWeek": 50694626,
+        "lastMonth": 205673632
       },
       "voteCount": 0
     },
@@ -40,9 +40,9 @@
       "pypiUrl": "https://pypi.org/project/sentence-transformers/",
       "githubUrl": "https://github.com/huggingface/sentence-transformers",
       "downloads": {
-        "lastDay": 532886,
-        "lastWeek": 4993000,
-        "lastMonth": 21867240
+        "lastDay": 544202,
+        "lastWeek": 5557046,
+        "lastMonth": 22124676
       },
       "voteCount": 0
     },
@@ -55,54 +55,9 @@
       "pypiUrl": "https://pypi.org/project/narwhals/",
       "githubUrl": "https://github.com/narwhals-dev/narwhals",
       "downloads": {
-        "lastDay": 5124305,
-        "lastWeek": 43067478,
-        "lastMonth": 158434888
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "gradio",
-      "name": "Gradio",
-      "description": "Python library for easily interacting with trained machine learning models",
-      "category": "model-serving",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/gradio/",
-      "githubUrl": "https://github.com/gradio-app/gradio",
-      "downloads": {
-        "lastDay": 160309,
-        "lastWeek": 1349825,
-        "lastMonth": 5877574
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "sqlmodel",
-      "name": "Sqlmodel",
-      "description": "SQLModel, SQL databases in Python, designed for simplicity, compatibility, and robustness.",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/sqlmodel/",
-      "githubUrl": "https://github.com/fastapi/sqlmodel",
-      "downloads": {
-        "lastDay": 499976,
-        "lastWeek": 6787503,
-        "lastMonth": 27547658
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "streamlit",
-      "name": "Streamlit",
-      "description": "A faster way to build and share data apps",
-      "category": "model-serving",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/streamlit/",
-      "githubUrl": "https://github.com/streamlit/streamlit",
-      "downloads": {
-        "lastDay": 452219,
-        "lastWeek": 4689140,
-        "lastMonth": 21633367
+        "lastDay": 5218128,
+        "lastWeek": 48210579,
+        "lastMonth": 172191483
       },
       "voteCount": 0
     },
@@ -115,24 +70,9 @@
       "pypiUrl": "https://pypi.org/project/prefect/",
       "githubUrl": "https://github.com/PrefectHQ/prefect",
       "downloads": {
-        "lastDay": 243217,
-        "lastWeek": 1962965,
-        "lastMonth": 8827447
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "google-cloud-storage",
-      "name": "Google Cloud Storage",
-      "description": "Google Cloud Storage API client library",
-      "category": "cloud-infrastructure",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/google-cloud-storage/",
-      "githubUrl": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-storage",
-      "downloads": {
-        "lastDay": 3416156,
-        "lastWeek": 36319800,
-        "lastMonth": 161234054
+        "lastDay": 241555,
+        "lastWeek": 2588371,
+        "lastMonth": 9571290
       },
       "voteCount": 0
     },
@@ -145,9 +85,69 @@
       "pypiUrl": "https://pypi.org/project/dagster/",
       "githubUrl": "https://github.com/dagster-io/dagster",
       "downloads": {
-        "lastDay": 156683,
-        "lastWeek": 2124654,
-        "lastMonth": 10233311
+        "lastDay": 179008,
+        "lastWeek": 2535201,
+        "lastMonth": 10145199
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "gradio",
+      "name": "Gradio",
+      "description": "Python library for easily interacting with trained machine learning models",
+      "category": "model-serving",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/gradio/",
+      "githubUrl": "https://github.com/gradio-app/gradio",
+      "downloads": {
+        "lastDay": 160650,
+        "lastWeek": 1447257,
+        "lastMonth": 5875563
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "streamlit",
+      "name": "Streamlit",
+      "description": "The agent-native framework for data apps and dashboards",
+      "category": "model-serving",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/streamlit/",
+      "githubUrl": "https://github.com/streamlit/streamlit",
+      "downloads": {
+        "lastDay": 500432,
+        "lastWeek": 5430190,
+        "lastMonth": 21656368
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "sqlmodel",
+      "name": "Sqlmodel",
+      "description": "SQLModel, SQL databases in Python, designed for simplicity, compatibility, and robustness.",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/sqlmodel/",
+      "githubUrl": "https://github.com/fastapi/sqlmodel",
+      "downloads": {
+        "lastDay": 593752,
+        "lastWeek": 7379050,
+        "lastMonth": 28485229
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "google-cloud-storage",
+      "name": "Google Cloud Storage",
+      "description": "Google Cloud Storage API client library",
+      "category": "cloud-infrastructure",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/google-cloud-storage/",
+      "githubUrl": "https://github.com/googleapis/google-cloud-python/tree/main/packages/google-cloud-storage",
+      "downloads": {
+        "lastDay": 3687351,
+        "lastWeek": 39969752,
+        "lastMonth": 161619607
       },
       "voteCount": 0
     },
@@ -160,9 +160,9 @@
       "pypiUrl": "https://pypi.org/project/azure-storage-blob/",
       "githubUrl": "https://github.com/Azure/azure-sdk-for-python/tree/main/sdk/storage/azure-storage-blob",
       "downloads": {
-        "lastDay": 2453129,
-        "lastWeek": 25200746,
-        "lastMonth": 107820209
+        "lastDay": 2473021,
+        "lastWeek": 26593276,
+        "lastMonth": 108639150
       },
       "voteCount": 0
     },
@@ -175,54 +175,9 @@
       "pypiUrl": "https://pypi.org/project/psycopg/",
       "githubUrl": "https://github.com/psycopg/psycopg",
       "downloads": {
-        "lastDay": 5201154,
-        "lastWeek": 52665677,
-        "lastMonth": 225401570
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "pymongo",
-      "name": "Pymongo",
-      "description": "PyMongo - the Official MongoDB Python driver",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/pymongo/",
-      "githubUrl": "https://github.com/mongodb/mongo-python-driver",
-      "downloads": {
-        "lastDay": 1673349,
-        "lastWeek": 17486500,
-        "lastMonth": 73590389
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "dash",
-      "name": "Dash",
-      "description": "A Python framework for building reactive web-apps. Developed by Plotly.",
-      "category": "developer-tools",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/dash/",
-      "githubUrl": "https://github.com/plotly/dash",
-      "downloads": {
-        "lastDay": 178010,
-        "lastWeek": 1877611,
-        "lastMonth": 7869342
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "elasticsearch",
-      "name": "Elasticsearch",
-      "description": "Python client for Elasticsearch",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/elasticsearch/",
-      "githubUrl": "https://github.com/elastic/elasticsearch-py",
-      "downloads": {
-        "lastDay": 905218,
-        "lastWeek": 8635482,
-        "lastMonth": 35336293
+        "lastDay": 5763373,
+        "lastWeek": 59778187,
+        "lastMonth": 233163784
       },
       "voteCount": 0
     },
@@ -235,9 +190,39 @@
       "pypiUrl": "https://pypi.org/project/deepspeed/",
       "githubUrl": "https://github.com/deepspeedai/DeepSpeed",
       "downloads": {
-        "lastDay": 19022,
-        "lastWeek": 206562,
-        "lastMonth": 1025953
+        "lastDay": 21042,
+        "lastWeek": 236232,
+        "lastMonth": 920377
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "pymongo",
+      "name": "Pymongo",
+      "description": "PyMongo - the Official MongoDB Python driver",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/pymongo/",
+      "githubUrl": "https://github.com/mongodb/mongo-python-driver",
+      "downloads": {
+        "lastDay": 1781052,
+        "lastWeek": 18316633,
+        "lastMonth": 74710210
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "dash",
+      "name": "Dash",
+      "description": "A Python framework for building reactive web-apps. Developed by Plotly.",
+      "category": "developer-tools",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/dash/",
+      "githubUrl": "https://github.com/plotly/dash",
+      "downloads": {
+        "lastDay": 171137,
+        "lastWeek": 1959766,
+        "lastMonth": 7901186
       },
       "voteCount": 0
     },
@@ -250,54 +235,9 @@
       "pypiUrl": "https://pypi.org/project/chromadb/",
       "githubUrl": "https://github.com/chroma-core/chroma",
       "downloads": {
-        "lastDay": 181544,
-        "lastWeek": 1590568,
-        "lastMonth": 7840147
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "evidently",
-      "name": "Evidently",
-      "description": "Open-source tools to analyze, monitor, and debug machine learning model in production.",
-      "category": "data-validation",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/evidently/",
-      "githubUrl": "https://github.com/evidentlyai/evidently",
-      "downloads": {
-        "lastDay": 21753,
-        "lastWeek": 199910,
-        "lastMonth": 825329
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "deltalake",
-      "name": "Deltalake",
-      "description": "Native Delta Lake Python binding based on delta-rs with Pandas integration",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/deltalake/",
-      "githubUrl": "https://github.com/delta-io/delta-rs",
-      "downloads": {
-        "lastDay": 236622,
-        "lastWeek": 2368426,
-        "lastMonth": 10457077
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "google-cloud-aiplatform",
-      "name": "Google Cloud Aiplatform",
-      "description": "Vertex AI API client library",
-      "category": "cloud-infrastructure",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/google-cloud-aiplatform/",
-      "githubUrl": "https://github.com/googleapis/python-aiplatform",
-      "downloads": {
-        "lastDay": 2439840,
-        "lastWeek": 20122776,
-        "lastMonth": 86806011
+        "lastDay": 198791,
+        "lastWeek": 1711495,
+        "lastMonth": 7423096
       },
       "voteCount": 0
     },
@@ -310,24 +250,54 @@
       "pypiUrl": "https://pypi.org/project/ibis-framework/",
       "githubUrl": "https://github.com/ibis-project/ibis",
       "downloads": {
-        "lastDay": 64360,
-        "lastWeek": 656646,
-        "lastMonth": 3169644
+        "lastDay": 57063,
+        "lastWeek": 836190,
+        "lastMonth": 3178897
       },
       "voteCount": 0
     },
     {
-      "packageName": "skypilot",
-      "name": "Skypilot",
-      "description": "SkyPilot: Manage all your AI compute.",
-      "category": "developer-tools",
+      "packageName": "elasticsearch",
+      "name": "Elasticsearch",
+      "description": "Python client for Elasticsearch",
+      "category": "databases-warehouses",
       "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/skypilot/",
-      "githubUrl": "https://github.com/skypilot-org/skypilot",
+      "pypiUrl": "https://pypi.org/project/elasticsearch/",
+      "githubUrl": "https://github.com/elastic/elasticsearch-py",
       "downloads": {
-        "lastDay": 46225,
-        "lastWeek": 391269,
-        "lastMonth": 1666286
+        "lastDay": 864869,
+        "lastWeek": 8217151,
+        "lastMonth": 35099515
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "evidently",
+      "name": "Evidently",
+      "description": "Open-source tools to analyze, monitor, and debug machine learning model in production.",
+      "category": "data-validation",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/evidently/",
+      "githubUrl": "https://github.com/evidentlyai/evidently",
+      "downloads": {
+        "lastDay": 23728,
+        "lastWeek": 216275,
+        "lastMonth": 844782
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "google-cloud-aiplatform",
+      "name": "Google Cloud Aiplatform",
+      "description": "Vertex AI API client library",
+      "category": "cloud-infrastructure",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/google-cloud-aiplatform/",
+      "githubUrl": "https://github.com/googleapis/python-aiplatform",
+      "downloads": {
+        "lastDay": 2622123,
+        "lastWeek": 21161876,
+        "lastMonth": 87065566
       },
       "voteCount": 0
     },
@@ -340,129 +310,9 @@
       "pypiUrl": "https://pypi.org/project/pgvector/",
       "githubUrl": "https://github.com/pgvector/pgvector-python",
       "downloads": {
-        "lastDay": 842559,
-        "lastWeek": 9151005,
-        "lastMonth": 42180779
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "qdrant-client",
-      "name": "Qdrant Client",
-      "description": "Client library for the Qdrant vector search engine",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/qdrant-client/",
-      "githubUrl": "https://github.com/qdrant/qdrant-client",
-      "downloads": {
-        "lastDay": 434556,
-        "lastWeek": 4126181,
-        "lastMonth": 16413364
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "mysql-connector-python",
-      "name": "Mysql Connector Python",
-      "description": "A self-contained Python driver for communicating with MySQL servers, using an API that is compliant with the Python Database API Specification v2.0 (PEP 249).",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/mysql-connector-python/",
-      "githubUrl": "https://github.com/mysql/mysql-connector-python",
-      "downloads": {
-        "lastDay": 651835,
-        "lastWeek": 5678093,
-        "lastMonth": 24743948
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "clickhouse-connect",
-      "name": "Clickhouse Connect",
-      "description": "ClickHouse Database Core Driver for Python, Pandas, and Superset",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/clickhouse-connect/",
-      "githubUrl": "https://github.com/ClickHouse/clickhouse-connect",
-      "downloads": {
-        "lastDay": 669310,
-        "lastWeek": 7219956,
-        "lastMonth": 32497202
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "openviking",
-      "name": "Openviking",
-      "description": "An Agent-native context database",
-      "category": "developer-tools",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/openviking/",
-      "githubUrl": "https://github.com/volcengine/openviking",
-      "downloads": {
-        "lastDay": 7978,
-        "lastWeek": 67234,
-        "lastMonth": 421583
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "bentoml",
-      "name": "Bentoml",
-      "description": "BentoML: The easiest way to serve AI apps and models",
-      "category": "model-serving",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/bentoml/",
-      "githubUrl": "https://github.com/bentoml/bentoml",
-      "downloads": {
-        "lastDay": 1752,
-        "lastWeek": 44889,
-        "lastMonth": 176683
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "cognee",
-      "name": "Cognee",
-      "description": "Cognee - is a library for enriching LLM context with a semantic layer for better understanding and reasoning.",
-      "category": "developer-tools",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/cognee/",
-      "githubUrl": "https://github.com/topoteretes/cognee",
-      "downloads": {
-        "lastDay": 7066,
-        "lastWeek": 56666,
-        "lastMonth": 210304
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "pyiceberg",
-      "name": "Pyiceberg",
-      "description": "Apache Iceberg is an open table format for huge analytic datasets",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/pyiceberg/",
-      "githubUrl": "https://github.com/apache/iceberg-python",
-      "downloads": {
-        "lastDay": 505263,
-        "lastWeek": 5049610,
-        "lastMonth": 23827048
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "neo4j",
-      "name": "Neo4J",
-      "description": "Neo4j Bolt driver for Python",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/neo4j/",
-      "githubUrl": "https://github.com/neo4j/neo4j-python-driver",
-      "downloads": {
-        "lastDay": 353852,
-        "lastWeek": 3524799,
-        "lastMonth": 14940990
+        "lastDay": 873289,
+        "lastWeek": 10672107,
+        "lastMonth": 42969462
       },
       "voteCount": 0
     },
@@ -475,188 +325,39 @@
       "pypiUrl": "https://pypi.org/project/metaflow/",
       "githubUrl": "https://github.com/Netflix/metaflow",
       "downloads": {
-        "lastDay": 6005,
-        "lastWeek": 92248,
-        "lastMonth": 435878
+        "lastDay": 7329,
+        "lastWeek": 131271,
+        "lastMonth": 453706
       },
       "voteCount": 0
     },
     {
-      "packageName": "modal",
-      "name": "Modal",
-      "description": "Python client library for Modal",
-      "category": "cloud-infrastructure",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/modal/",
-      "githubUrl": "https://github.com/modal-labs/modal-client",
-      "downloads": {
-        "lastDay": 907759,
-        "lastWeek": 9644672,
-        "lastMonth": 46999152
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "docsgpt",
-      "name": "Docsgpt",
-      "description": "DocsGPT backend: chat with your documents, agents, and tools.",
+      "packageName": "skypilot",
+      "name": "Skypilot",
+      "description": "SkyPilot: Manage all your AI compute.",
       "category": "developer-tools",
       "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/docsgpt/",
-      "githubUrl": "https://github.com/arc53/DocsGPT",
+      "pypiUrl": "https://pypi.org/project/skypilot/",
+      "githubUrl": "https://github.com/skypilot-org/skypilot",
       "downloads": {
-        "lastDay": 3,
-        "lastWeek": 166,
-        "lastMonth": 413
+        "lastDay": 34182,
+        "lastWeek": 396561,
+        "lastMonth": 1664161
       },
       "voteCount": 0
     },
     {
-      "packageName": "ydata-profiling",
-      "name": "Ydata Profiling",
-      "description": "Generate profile report for pandas DataFrame",
-      "category": "data-validation",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/ydata-profiling/",
-      "githubUrl": "https://github.com/ydataai/ydata-profiling",
-      "downloads": {
-        "lastDay": 10186,
-        "lastWeek": 113390,
-        "lastMonth": 574002
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "minio",
-      "name": "Minio",
-      "description": "MinIO Python SDK for Amazon S3 Compatible Cloud Storage",
-      "category": "cloud-infrastructure",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/minio/",
-      "githubUrl": "https://github.com/minio/minio-py",
-      "downloads": {
-        "lastDay": 244768,
-        "lastWeek": 2543947,
-        "lastMonth": 11042848
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "feast",
-      "name": "Feast",
-      "description": "Python SDK for Feast",
+      "packageName": "dlt",
+      "name": "Dlt",
+      "description": "dlt is an open-source python-first scalable data loading library that does not require any backend to run.",
       "category": "developer-tools",
       "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/feast/",
-      "githubUrl": "https://github.com/feast-dev/feast",
+      "pypiUrl": "https://pypi.org/project/dlt/",
+      "githubUrl": "https://github.com/dlt-hub/dlt",
       "downloads": {
-        "lastDay": 4036,
-        "lastWeek": 70122,
-        "lastMonth": 281556
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "databricks-sql-connector",
-      "name": "Databricks Sql Connector",
-      "description": "Databricks SQL Connector for Python",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/databricks-sql-connector/",
-      "githubUrl": "https://github.com/databricks/databricks-sql-python",
-      "downloads": {
-        "lastDay": 884227,
-        "lastWeek": 8445226,
-        "lastMonth": 36900076
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "asyncpg",
-      "name": "Asyncpg",
-      "description": "An asyncio PostgreSQL driver",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/asyncpg/",
-      "downloads": {
-        "lastDay": 3696445,
-        "lastWeek": 35543105,
-        "lastMonth": 146289199
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "litserve",
-      "name": "Litserve",
-      "description": "Lightweight AI server.",
-      "category": "model-serving",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/litserve/",
-      "githubUrl": "https://github.com/Lightning-AI/litserve",
-      "downloads": {
-        "lastDay": 573,
-        "lastWeek": 20232,
-        "lastMonth": 67011
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "koalas",
-      "name": "Koalas",
-      "description": "Koalas: pandas API on Apache Spark",
-      "category": "data-dataframe",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/koalas/",
-      "githubUrl": "https://github.com/databricks/koalas",
-      "downloads": {
-        "lastDay": 11642,
-        "lastWeek": 96287,
-        "lastMonth": 447194
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "trino",
-      "name": "Trino",
-      "description": "Client for the Trino distributed SQL Engine",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/trino/",
-      "githubUrl": "https://github.com/trinodb/trino-python-client",
-      "downloads": {
-        "lastDay": 323539,
-        "lastWeek": 3432010,
-        "lastMonth": 16018208
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "rasa",
-      "name": "Rasa",
-      "description": "Open source machine learning framework to automate text- and voice-based conversations: NLU, dialogue management, connect to Slack, Facebook, and more - Create chatbots and voice assistants",
-      "category": "developer-tools",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/rasa/",
-      "githubUrl": "https://github.com/rasahq/rasa",
-      "downloads": {
-        "lastDay": 3098,
-        "lastWeek": 22286,
-        "lastMonth": 114495
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "databases",
-      "name": "Databases",
-      "description": "Async database support for Python.",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/databases/",
-      "githubUrl": "https://github.com/encode/databases",
-      "downloads": {
-        "lastDay": 11275,
-        "lastWeek": 144826,
-        "lastMonth": 656647
+        "lastDay": 127547,
+        "lastWeek": 1602613,
+        "lastMonth": 6478174
       },
       "voteCount": 0
     },
@@ -669,24 +370,278 @@
       "pypiUrl": "https://pypi.org/project/ludwig/",
       "githubUrl": "https://github.com/ludwig-ai/ludwig",
       "downloads": {
-        "lastDay": 53,
-        "lastWeek": 703,
-        "lastMonth": 2982
+        "lastDay": 342,
+        "lastWeek": 1495,
+        "lastMonth": 3770
       },
       "voteCount": 0
     },
     {
-      "packageName": "deepchecks",
-      "name": "Deepchecks",
-      "description": "Package for validating your machine learning model and data",
+      "packageName": "openviking",
+      "name": "Openviking",
+      "description": "An Agent-native context database",
+      "category": "developer-tools",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/openviking/",
+      "githubUrl": "https://github.com/volcengine/openviking",
+      "downloads": {
+        "lastDay": 15500,
+        "lastWeek": 103437,
+        "lastMonth": 422157
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "clickhouse-connect",
+      "name": "Clickhouse Connect",
+      "description": "ClickHouse Database Core Driver for Python, Pandas, and Superset",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/clickhouse-connect/",
+      "githubUrl": "https://github.com/ClickHouse/clickhouse-connect",
+      "downloads": {
+        "lastDay": 735864,
+        "lastWeek": 8394650,
+        "lastMonth": 32600443
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "cognee",
+      "name": "Cognee",
+      "description": "Cognee - is a library for enriching LLM context with a semantic layer for better understanding and reasoning.",
+      "category": "developer-tools",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/cognee/",
+      "githubUrl": "https://github.com/topoteretes/cognee",
+      "downloads": {
+        "lastDay": 7525,
+        "lastWeek": 72027,
+        "lastMonth": 241503
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "pyiceberg",
+      "name": "Pyiceberg",
+      "description": "Apache Iceberg is an open table format for huge analytic datasets",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/pyiceberg/",
+      "githubUrl": "https://github.com/apache/iceberg-python",
+      "downloads": {
+        "lastDay": 578002,
+        "lastWeek": 5848759,
+        "lastMonth": 23519109
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "qdrant-client",
+      "name": "Qdrant Client",
+      "description": "Client library for the Qdrant vector search engine",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/qdrant-client/",
+      "githubUrl": "https://github.com/qdrant/qdrant-client",
+      "downloads": {
+        "lastDay": 445360,
+        "lastWeek": 4305371,
+        "lastMonth": 16815521
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "ydata-profiling",
+      "name": "Ydata Profiling",
+      "description": "Generate profile report for pandas DataFrame",
       "category": "data-validation",
       "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/deepchecks/",
-      "githubUrl": "https://github.com/deepchecks/deepchecks",
+      "pypiUrl": "https://pypi.org/project/ydata-profiling/",
+      "githubUrl": "https://github.com/ydataai/ydata-profiling",
       "downloads": {
-        "lastDay": 408,
-        "lastWeek": 4370,
-        "lastMonth": 17857
+        "lastDay": 15855,
+        "lastWeek": 137054,
+        "lastMonth": 558518
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "mysql-connector-python",
+      "name": "Mysql Connector Python",
+      "description": "A self-contained Python driver for communicating with MySQL servers, using an API that is compliant with the Python Database API Specification v2.0 (PEP 249).",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/mysql-connector-python/",
+      "githubUrl": "https://github.com/mysql/mysql-connector-python",
+      "downloads": {
+        "lastDay": 663216,
+        "lastWeek": 5872393,
+        "lastMonth": 24426547
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "neo4j",
+      "name": "Neo4J",
+      "description": "Neo4j Bolt driver for Python",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/neo4j/",
+      "githubUrl": "https://github.com/neo4j/neo4j-python-driver",
+      "downloads": {
+        "lastDay": 375957,
+        "lastWeek": 3748120,
+        "lastMonth": 14991027
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "minio",
+      "name": "Minio",
+      "description": "MinIO Python SDK for Amazon S3 Compatible Cloud Storage",
+      "category": "cloud-infrastructure",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/minio/",
+      "githubUrl": "https://github.com/minio/minio-py",
+      "downloads": {
+        "lastDay": 263580,
+        "lastWeek": 2690388,
+        "lastMonth": 11032900
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "litserve",
+      "name": "Litserve",
+      "description": "Lightweight AI server.",
+      "category": "model-serving",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/litserve/",
+      "githubUrl": "https://github.com/Lightning-AI/litserve",
+      "downloads": {
+        "lastDay": 1230,
+        "lastWeek": 27446,
+        "lastMonth": 82047
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "asyncpg",
+      "name": "Asyncpg",
+      "description": "An asyncio PostgreSQL driver",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/asyncpg/",
+      "downloads": {
+        "lastDay": 4019091,
+        "lastWeek": 40321911,
+        "lastMonth": 152680427
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "bentoml",
+      "name": "Bentoml",
+      "description": "BentoML: The easiest way to serve AI apps and models",
+      "category": "model-serving",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/bentoml/",
+      "githubUrl": "https://github.com/bentoml/bentoml",
+      "downloads": {
+        "lastDay": 1815,
+        "lastWeek": 37588,
+        "lastMonth": 171594
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "feast",
+      "name": "Feast",
+      "description": "Python SDK for Feast",
+      "category": "developer-tools",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/feast/",
+      "githubUrl": "https://github.com/feast-dev/feast",
+      "downloads": {
+        "lastDay": 4704,
+        "lastWeek": 72823,
+        "lastMonth": 293523
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "databricks-sql-connector",
+      "name": "Databricks Sql Connector",
+      "description": "Databricks SQL Connector for Python",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/databricks-sql-connector/",
+      "githubUrl": "https://github.com/databricks/databricks-sql-python",
+      "downloads": {
+        "lastDay": 889271,
+        "lastWeek": 8764792,
+        "lastMonth": 36632002
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "trino",
+      "name": "Trino",
+      "description": "Client for the Trino distributed SQL Engine",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/trino/",
+      "githubUrl": "https://github.com/trinodb/trino-python-client",
+      "downloads": {
+        "lastDay": 317576,
+        "lastWeek": 3795023,
+        "lastMonth": 15962975
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "koalas",
+      "name": "Koalas",
+      "description": "Koalas: pandas API on Apache Spark",
+      "category": "data-dataframe",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/koalas/",
+      "githubUrl": "https://github.com/databricks/koalas",
+      "downloads": {
+        "lastDay": 11707,
+        "lastWeek": 96302,
+        "lastMonth": 424839
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "rasa",
+      "name": "Rasa",
+      "description": "Open source machine learning framework to automate text- and voice-based conversations: NLU, dialogue management, connect to Slack, Facebook, and more - Create chatbots and voice assistants",
+      "category": "developer-tools",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/rasa/",
+      "githubUrl": "https://github.com/rasahq/rasa",
+      "downloads": {
+        "lastDay": 3067,
+        "lastWeek": 22536,
+        "lastMonth": 104982
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "databases",
+      "name": "Databases",
+      "description": "Async database support for Python.",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/databases/",
+      "githubUrl": "https://github.com/encode/databases",
+      "downloads": {
+        "lastDay": 11234,
+        "lastWeek": 147708,
+        "lastMonth": 637964
       },
       "voteCount": 0
     },
@@ -699,9 +654,9 @@
       "pypiUrl": "https://pypi.org/project/pyjanitor/",
       "githubUrl": "https://github.com/pyjanitor-devs/pyjanitor",
       "downloads": {
-        "lastDay": 4682,
-        "lastWeek": 46170,
-        "lastMonth": 169597
+        "lastDay": 6614,
+        "lastWeek": 54480,
+        "lastMonth": 188587
       },
       "voteCount": 0
     },
@@ -714,9 +669,9 @@
       "pypiUrl": "https://pypi.org/project/weaviate-client/",
       "githubUrl": "https://github.com/weaviate/weaviate-python-client",
       "downloads": {
-        "lastDay": 118800,
-        "lastWeek": 1271775,
-        "lastMonth": 5246108
+        "lastDay": 183221,
+        "lastWeek": 1476021,
+        "lastMonth": 5590773
       },
       "voteCount": 0
     },
@@ -729,9 +684,24 @@
       "pypiUrl": "https://pypi.org/project/mage-ai/",
       "githubUrl": "https://github.com/mage-ai/mage-ai",
       "downloads": {
-        "lastDay": 149,
-        "lastWeek": 3514,
-        "lastMonth": 12775
+        "lastDay": 139,
+        "lastWeek": 3943,
+        "lastMonth": 14042
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "deepchecks",
+      "name": "Deepchecks",
+      "description": "Package for validating your machine learning model and data",
+      "category": "data-validation",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/deepchecks/",
+      "githubUrl": "https://github.com/deepchecks/deepchecks",
+      "downloads": {
+        "lastDay": 388,
+        "lastWeek": 3842,
+        "lastMonth": 17161
       },
       "voteCount": 0
     },
@@ -744,9 +714,9 @@
       "pypiUrl": "https://pypi.org/project/recommenders/",
       "githubUrl": "https://github.com/recommenders-team/recommenders",
       "downloads": {
-        "lastDay": 294,
-        "lastWeek": 2056,
-        "lastMonth": 16074
+        "lastDay": 262,
+        "lastWeek": 2111,
+        "lastMonth": 16440
       },
       "voteCount": 0
     },
@@ -758,54 +728,9 @@
       "gapType": "no-plugin",
       "pypiUrl": "https://pypi.org/project/tritonclient/",
       "downloads": {
-        "lastDay": 223921,
-        "lastWeek": 2025417,
-        "lastMonth": 9418017
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "semantica",
-      "name": "Semantica",
-      "description": "Graph-Native Infrastructure for Context and Accountable AI Systems: context graphs, decision intelligence, full provenance tracking, and explainable reasoning engines — every AI decision traceable, ev",
-      "category": "developer-tools",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/semantica/",
-      "githubUrl": "https://github.com/semantica-agi/semantica",
-      "downloads": {
-        "lastDay": 185,
-        "lastWeek": 2888,
-        "lastMonth": 12740
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "mlrun",
-      "name": "Mlrun",
-      "description": "Tracking and config of machine learning runs",
-      "category": "developer-tools",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/mlrun/",
-      "githubUrl": "https://github.com/mlrun/mlrun",
-      "downloads": {
-        "lastDay": 651,
-        "lastWeek": 3764,
-        "lastMonth": 16935
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "fedml",
-      "name": "Fedml",
-      "description": "A research and production integrated edge-cloud library for federated/distributed machine learning at anywhere at any scale.",
-      "category": "developer-tools",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/fedml/",
-      "githubUrl": "https://github.com/FedML-AI/FedML",
-      "downloads": {
-        "lastDay": 63,
-        "lastWeek": 244,
-        "lastMonth": 2463
+        "lastDay": 208681,
+        "lastWeek": 1762886,
+        "lastMonth": 9164661
       },
       "voteCount": 0
     },
@@ -818,38 +743,54 @@
       "pypiUrl": "https://pypi.org/project/seldon-core/",
       "githubUrl": "https://github.com/SeldonIO/seldon-core",
       "downloads": {
-        "lastDay": 186,
-        "lastWeek": 1882,
-        "lastMonth": 6460
+        "lastDay": 258,
+        "lastWeek": 2559,
+        "lastMonth": 7735
       },
       "voteCount": 0
     },
     {
-      "packageName": "lancedb",
-      "name": "Lancedb",
-      "description": "Embedded database for vector, full-text and hybrid search on Lance tables",
-      "category": "databases-warehouses",
+      "packageName": "semantica",
+      "name": "Semantica",
+      "description": "Graph-Native Infrastructure for Context and Accountable AI Systems: context graphs, decision intelligence, full provenance tracking, and explainable reasoning engines — every AI decision traceable, ev",
+      "category": "developer-tools",
       "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/lancedb/",
+      "pypiUrl": "https://pypi.org/project/semantica/",
+      "githubUrl": "https://github.com/semantica-agi/semantica",
       "downloads": {
-        "lastDay": 127432,
-        "lastWeek": 1221690,
-        "lastMonth": 5961119
+        "lastDay": 376,
+        "lastWeek": 2703,
+        "lastMonth": 12344
       },
       "voteCount": 0
     },
     {
-      "packageName": "runpod",
-      "name": "Runpod",
-      "description": "🐍 | Python library for Runpod API and serverless worker SDK.",
-      "category": "cloud-infrastructure",
+      "packageName": "mlrun",
+      "name": "Mlrun",
+      "description": "Tracking and config of machine learning runs",
+      "category": "developer-tools",
       "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/runpod/",
-      "githubUrl": "https://github.com/runpod/runpod-python",
+      "pypiUrl": "https://pypi.org/project/mlrun/",
+      "githubUrl": "https://github.com/mlrun/mlrun",
       "downloads": {
-        "lastDay": 14055,
-        "lastWeek": 126676,
-        "lastMonth": 582459
+        "lastDay": 432,
+        "lastWeek": 3712,
+        "lastMonth": 16152
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "docsgpt",
+      "name": "Docsgpt",
+      "description": "DocsGPT backend: chat with your documents, agents, and tools.",
+      "category": "developer-tools",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/docsgpt/",
+      "githubUrl": "https://github.com/arc53/DocsGPT",
+      "downloads": {
+        "lastDay": 21,
+        "lastWeek": 81,
+        "lastMonth": 437
       },
       "voteCount": 0
     },
@@ -862,9 +803,53 @@
       "pypiUrl": "https://pypi.org/project/fugue/",
       "githubUrl": "http://github.com/fugue-project/fugue",
       "downloads": {
-        "lastDay": 37895,
-        "lastWeek": 454197,
-        "lastMonth": 1959802
+        "lastDay": 48042,
+        "lastWeek": 543798,
+        "lastMonth": 2068387
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "lancedb",
+      "name": "Lancedb",
+      "description": "Embedded database for vector, full-text and hybrid search on Lance tables",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/lancedb/",
+      "downloads": {
+        "lastDay": 134435,
+        "lastWeek": 1311625,
+        "lastMonth": 5654566
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "fedml",
+      "name": "Fedml",
+      "description": "A research and production integrated edge-cloud library for federated/distributed machine learning at anywhere at any scale.",
+      "category": "developer-tools",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/fedml/",
+      "githubUrl": "https://github.com/FedML-AI/FedML",
+      "downloads": {
+        "lastDay": 18,
+        "lastWeek": 110,
+        "lastMonth": 965
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "data-diff",
+      "name": "Data Diff",
+      "description": "Command-line tool and Python library to efficiently diff rows across two different databases.",
+      "category": "developer-tools",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/data-diff/",
+      "githubUrl": "https://github.com/datafold/data-diff",
+      "downloads": {
+        "lastDay": 206,
+        "lastWeek": 5137,
+        "lastMonth": 18537
       },
       "voteCount": 0
     },
@@ -876,37 +861,9 @@
       "gapType": "no-plugin",
       "pypiUrl": "https://pypi.org/project/cassandra-driver/",
       "downloads": {
-        "lastDay": 47713,
-        "lastWeek": 516629,
-        "lastMonth": 2349205
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "pinecone-client",
-      "name": "Pinecone Client",
-      "description": "Pinecone client (DEPRECATED)",
-      "category": "databases-warehouses",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/pinecone-client/",
-      "downloads": {
-        "lastDay": 46505,
-        "lastWeek": 422528,
-        "lastMonth": 1944100
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "pointblank",
-      "name": "Pointblank",
-      "description": "Find out if your data is what you think it is.",
-      "category": "developer-tools",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/pointblank/",
-      "downloads": {
-        "lastDay": 327,
-        "lastWeek": 16912,
-        "lastMonth": 48798
+        "lastDay": 50264,
+        "lastWeek": 523693,
+        "lastMonth": 2261775
       },
       "voteCount": 0
     },
@@ -918,23 +875,23 @@
       "gapType": "no-plugin",
       "pypiUrl": "https://pypi.org/project/great-tables/",
       "downloads": {
-        "lastDay": 10674,
-        "lastWeek": 153877,
-        "lastMonth": 624542
+        "lastDay": 12844,
+        "lastWeek": 172823,
+        "lastMonth": 634910
       },
       "voteCount": 0
     },
     {
-      "packageName": "azureml-core",
-      "name": "Azureml Core",
-      "description": "Azure Machine Learning core packages, modules, and classes",
-      "category": "cloud-infrastructure",
+      "packageName": "pinecone-client",
+      "name": "Pinecone Client",
+      "description": "Pinecone client (DEPRECATED)",
+      "category": "databases-warehouses",
       "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/azureml-core/",
+      "pypiUrl": "https://pypi.org/project/pinecone-client/",
       "downloads": {
-        "lastDay": 13697,
-        "lastWeek": 127723,
-        "lastMonth": 559440
+        "lastDay": 43023,
+        "lastWeek": 400159,
+        "lastMonth": 1823844
       },
       "voteCount": 0
     },
@@ -948,23 +905,8 @@
       "githubUrl": "https://github.com/Rath-Team/OpenRath",
       "downloads": {
         "lastDay": 2,
-        "lastWeek": 12,
-        "lastMonth": 52
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "dlt",
-      "name": "Dlt",
-      "description": "dlt is an open-source python-first scalable data loading library that does not require any backend to run.",
-      "category": "developer-tools",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/dlt/",
-      "githubUrl": "https://github.com/dlt-hub/dlt",
-      "downloads": {
-        "lastDay": 125421,
-        "lastWeek": 1383426,
-        "lastMonth": 6467675
+        "lastWeek": 9,
+        "lastMonth": 34
       },
       "voteCount": 0
     },
@@ -976,53 +918,39 @@
       "gapType": "no-plugin",
       "pypiUrl": "https://pypi.org/project/daft/",
       "downloads": {
-        "lastDay": 13422,
-        "lastWeek": 92905,
-        "lastMonth": 496114
+        "lastDay": 14546,
+        "lastWeek": 112213,
+        "lastMonth": 473168
       },
       "voteCount": 0
     },
     {
-      "packageName": "data-diff",
-      "name": "Data Diff",
-      "description": "Command-line tool and Python library to efficiently diff rows across two different databases.",
+      "packageName": "deltalake",
+      "name": "Deltalake",
+      "description": "Native Delta Lake Python binding based on delta-rs with Pandas integration",
+      "category": "databases-warehouses",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/deltalake/",
+      "githubUrl": "https://github.com/delta-io/delta-rs",
+      "downloads": {
+        "lastDay": 246934,
+        "lastWeek": 2637176,
+        "lastMonth": 10557406
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "bernstein",
+      "name": "Bernstein",
+      "description": "An open-source governance layer for AI agents. No model in the coordination loop, so replaying a plan reproduces its task graph byte-identically, and run receipts are byte-identical across independent",
       "category": "developer-tools",
       "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/data-diff/",
-      "githubUrl": "https://github.com/datafold/data-diff",
+      "pypiUrl": "https://pypi.org/project/bernstein/",
+      "githubUrl": "https://github.com/sipyourdrink-ltd/bernstein",
       "downloads": {
-        "lastDay": 176,
-        "lastWeek": 3582,
-        "lastMonth": 17948
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "cudf",
-      "name": "Cudf",
-      "description": "",
-      "category": "data-dataframe",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/cudf/",
-      "githubUrl": "https://github.com/rapidsai/dask-cuda",
-      "downloads": {
-        "lastDay": 88,
-        "lastWeek": 399,
-        "lastMonth": 1396
-      },
-      "voteCount": 0
-    },
-    {
-      "packageName": "kserve",
-      "name": "Kserve",
-      "description": "KServe Python SDK",
-      "category": "model-serving",
-      "gapType": "no-plugin",
-      "pypiUrl": "https://pypi.org/project/kserve/",
-      "downloads": {
-        "lastDay": 1005,
-        "lastWeek": 14488,
-        "lastMonth": 88303
+        "lastDay": 109,
+        "lastWeek": 1199,
+        "lastMonth": 7064
       },
       "voteCount": 0
     },
@@ -1035,9 +963,82 @@
       "pypiUrl": "https://pypi.org/project/dcs-core/",
       "githubUrl": "https://github.com/datachecks/dcs-core",
       "downloads": {
-        "lastDay": 0,
-        "lastWeek": 7,
-        "lastMonth": 49
+        "lastDay": 4,
+        "lastWeek": 16,
+        "lastMonth": 46
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "kserve",
+      "name": "Kserve",
+      "description": "KServe Python SDK",
+      "category": "model-serving",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/kserve/",
+      "downloads": {
+        "lastDay": 1088,
+        "lastWeek": 18280,
+        "lastMonth": 91125
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "pointblank",
+      "name": "Pointblank",
+      "description": "Find out if your data is what you think it is.",
+      "category": "developer-tools",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/pointblank/",
+      "downloads": {
+        "lastDay": 565,
+        "lastWeek": 7905,
+        "lastMonth": 47670
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "cudf",
+      "name": "Cudf",
+      "description": "",
+      "category": "data-dataframe",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/cudf/",
+      "githubUrl": "https://github.com/rapidsai/dask-cuda",
+      "downloads": {
+        "lastDay": 50,
+        "lastWeek": 353,
+        "lastMonth": 1420
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "modal",
+      "name": "Modal",
+      "description": "Python client library for Modal",
+      "category": "cloud-infrastructure",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/modal/",
+      "githubUrl": "https://github.com/modal-labs/modal-client",
+      "downloads": {
+        "lastDay": 1122413,
+        "lastWeek": 9717166,
+        "lastMonth": 44612080
+      },
+      "voteCount": 0
+    },
+    {
+      "packageName": "runpod",
+      "name": "Runpod",
+      "description": "🐍 | Python library for Runpod API and serverless worker SDK.",
+      "category": "cloud-infrastructure",
+      "gapType": "no-plugin",
+      "pypiUrl": "https://pypi.org/project/runpod/",
+      "githubUrl": "https://github.com/runpod/runpod-python",
+      "downloads": {
+        "lastDay": 12873,
+        "lastWeek": 119599,
+        "lastMonth": 545570
       },
       "voteCount": 0
     },
@@ -1050,9 +1051,9 @@
       "pypiUrl": "https://pypi.org/project/aligned/",
       "githubUrl": "https://github.com/MatsMoll/aligned",
       "downloads": {
-        "lastDay": 3,
-        "lastWeek": 162,
-        "lastMonth": 1160
+        "lastDay": 2,
+        "lastWeek": 149,
+        "lastMonth": 1103
       },
       "voteCount": 0
     },
@@ -1065,9 +1066,9 @@
       "pypiUrl": "https://pypi.org/project/dataops-testgen/",
       "githubUrl": "https://github.com/DataKitchen/dataops-testgen",
       "downloads": {
-        "lastDay": 4,
-        "lastWeek": 65,
-        "lastMonth": 489
+        "lastDay": 10,
+        "lastWeek": 64,
+        "lastMonth": 417
       },
       "voteCount": 0
     },
@@ -1080,9 +1081,9 @@
       "pypiUrl": "https://pypi.org/project/redis/",
       "githubUrl": "https://github.com/redis/redis-py",
       "downloads": {
-        "lastDay": 6021485,
-        "lastWeek": 59907505,
-        "lastMonth": 247701202
+        "lastDay": 6651130,
+        "lastWeek": 66216617,
+        "lastMonth": 255281720
       },
       "voteCount": 0,
       "belowThreshold": true
@@ -1096,9 +1097,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-airflow/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-airflow",
       "downloads": {
-        "lastDay": 6,
-        "lastWeek": 213,
-        "lastMonth": 450
+        "lastDay": 15,
+        "lastWeek": 69,
+        "lastMonth": 367
       },
       "voteCount": 0,
       "existingPluginSlug": "airflow"
@@ -1112,9 +1113,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-async-fsspec/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-async-fsspec",
       "downloads": {
-        "lastDay": 0,
-        "lastWeek": 111,
-        "lastMonth": 303
+        "lastDay": 3,
+        "lastWeek": 27,
+        "lastMonth": 221
       },
       "voteCount": 0,
       "existingPluginSlug": "async-fsspec"
@@ -1128,9 +1129,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-athena/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-aws-athena",
       "downloads": {
-        "lastDay": 22,
-        "lastWeek": 418,
-        "lastMonth": 1610
+        "lastDay": 5,
+        "lastWeek": 87,
+        "lastMonth": 1461
       },
       "voteCount": 0,
       "existingPluginSlug": "aws-athena"
@@ -1144,9 +1145,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-awsbatch/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-aws-batch",
       "downloads": {
-        "lastDay": 110,
-        "lastWeek": 366,
-        "lastMonth": 663
+        "lastDay": 6,
+        "lastWeek": 271,
+        "lastMonth": 749
       },
       "voteCount": 0,
       "existingPluginSlug": "aws-batch"
@@ -1160,9 +1161,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-awsemrserverless/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-aws-emr-serverless",
       "downloads": {
-        "lastDay": 12,
-        "lastWeek": 120,
-        "lastMonth": 599
+        "lastDay": 9,
+        "lastWeek": 103,
+        "lastMonth": 518
       },
       "voteCount": 0,
       "existingPluginSlug": "aws-emr-serverless"
@@ -1176,9 +1177,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-awssagemaker/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-aws-sagemaker",
       "downloads": {
-        "lastDay": 20,
-        "lastWeek": 330,
-        "lastMonth": 1544
+        "lastDay": 27,
+        "lastWeek": 159,
+        "lastMonth": 1275
       },
       "voteCount": 0,
       "existingPluginSlug": "aws-sagemaker"
@@ -1192,9 +1193,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-comet-ml/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-comet-ml",
       "downloads": {
-        "lastDay": 0,
-        "lastWeek": 74,
-        "lastMonth": 259
+        "lastDay": 1,
+        "lastWeek": 41,
+        "lastMonth": 186
       },
       "voteCount": 0,
       "existingPluginSlug": "comet-ml"
@@ -1208,9 +1209,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-deck-standard/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-deck-standard",
       "downloads": {
-        "lastDay": 71,
-        "lastWeek": 4456,
-        "lastMonth": 21198
+        "lastDay": 73,
+        "lastWeek": 5161,
+        "lastMonth": 20661
       },
       "voteCount": 0,
       "existingPluginSlug": "deck-standard"
@@ -1224,9 +1225,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-dgxc-lepton/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-dgxc-lepton",
       "downloads": {
-        "lastDay": 0,
-        "lastWeek": 40,
-        "lastMonth": 209
+        "lastDay": 4,
+        "lastWeek": 24,
+        "lastMonth": 128
       },
       "voteCount": 0,
       "existingPluginSlug": "dgxc-lepton"
@@ -1240,9 +1241,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-dolt/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-dolt",
       "downloads": {
-        "lastDay": 4,
-        "lastWeek": 214,
-        "lastMonth": 990
+        "lastDay": 7,
+        "lastWeek": 36,
+        "lastMonth": 850
       },
       "voteCount": 0,
       "existingPluginSlug": "dolt"
@@ -1256,9 +1257,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-duckdb/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-duckdb",
       "downloads": {
-        "lastDay": 0,
-        "lastWeek": 123,
-        "lastMonth": 494
+        "lastDay": 3,
+        "lastWeek": 29,
+        "lastMonth": 367
       },
       "voteCount": 0,
       "existingPluginSlug": "duckdb"
@@ -1272,9 +1273,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-envd/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-envd",
       "downloads": {
-        "lastDay": 12,
-        "lastWeek": 921,
-        "lastMonth": 5915
+        "lastDay": 34,
+        "lastWeek": 1200,
+        "lastMonth": 5462
       },
       "voteCount": 0,
       "existingPluginSlug": "envd"
@@ -1288,9 +1289,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-flyteinteractive/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-flyteinteractive",
       "downloads": {
-        "lastDay": 167,
-        "lastWeek": 1672,
-        "lastMonth": 8766
+        "lastDay": 141,
+        "lastWeek": 3189,
+        "lastMonth": 9964
       },
       "voteCount": 0,
       "existingPluginSlug": "flyteinteractive"
@@ -1304,9 +1305,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-data-fsspec/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-data-fsspec",
       "downloads": {
-        "lastDay": 0,
-        "lastWeek": 225,
-        "lastMonth": 1220
+        "lastDay": 3,
+        "lastWeek": 50,
+        "lastMonth": 985
       },
       "voteCount": 0,
       "existingPluginSlug": "data-fsspec"
@@ -1320,9 +1321,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-geopandas/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-geopandas",
       "downloads": {
-        "lastDay": 0,
-        "lastWeek": 41,
-        "lastMonth": 243
+        "lastDay": 5,
+        "lastWeek": 23,
+        "lastMonth": 150
       },
       "voteCount": 0,
       "existingPluginSlug": "geopandas"
@@ -1336,9 +1337,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-identity_aware_proxy/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-identity-aware-proxy",
       "downloads": {
-        "lastDay": 2,
-        "lastWeek": 536,
-        "lastMonth": 2382
+        "lastDay": 13,
+        "lastWeek": 539,
+        "lastMonth": 2275
       },
       "voteCount": 0,
       "existingPluginSlug": "identity-aware-proxy"
@@ -1352,9 +1353,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-great_expectations/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-greatexpectations",
       "downloads": {
-        "lastDay": 10,
-        "lastWeek": 269,
-        "lastMonth": 1478
+        "lastDay": 3,
+        "lastWeek": 48,
+        "lastMonth": 962
       },
       "voteCount": 0,
       "existingPluginSlug": "greatexpectations"
@@ -1368,9 +1369,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-hive/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-hive",
       "downloads": {
-        "lastDay": 82,
-        "lastWeek": 430,
-        "lastMonth": 1764
+        "lastDay": 5,
+        "lastWeek": 97,
+        "lastMonth": 1647
       },
       "voteCount": 0,
       "existingPluginSlug": "hive"
@@ -1385,8 +1386,8 @@
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-inference",
       "downloads": {
         "lastDay": 3,
-        "lastWeek": 93,
-        "lastMonth": 322
+        "lastWeek": 40,
+        "lastMonth": 233
       },
       "voteCount": 0,
       "existingPluginSlug": "inference"
@@ -1400,9 +1401,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-kfmpi/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-kf-mpi",
       "downloads": {
-        "lastDay": 68,
-        "lastWeek": 3962,
-        "lastMonth": 21798
+        "lastDay": 65,
+        "lastWeek": 2647,
+        "lastMonth": 18628
       },
       "voteCount": 0,
       "existingPluginSlug": "kf-mpi"
@@ -1416,9 +1417,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-kfpytorch/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-kf-pytorch",
       "downloads": {
-        "lastDay": 69,
-        "lastWeek": 2983,
-        "lastMonth": 19949
+        "lastDay": 100,
+        "lastWeek": 3998,
+        "lastMonth": 19722
       },
       "voteCount": 0,
       "existingPluginSlug": "kf-pytorch"
@@ -1432,9 +1433,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-kftensorflow/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-kf-tensorflow",
       "downloads": {
-        "lastDay": 2,
-        "lastWeek": 321,
-        "lastMonth": 771
+        "lastDay": 11,
+        "lastWeek": 106,
+        "lastMonth": 655
       },
       "voteCount": 0,
       "existingPluginSlug": "kf-tensorflow"
@@ -1448,9 +1449,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-pod/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-k8s-pod",
       "downloads": {
-        "lastDay": 138,
-        "lastWeek": 6052,
-        "lastMonth": 28208
+        "lastDay": 146,
+        "lastWeek": 4167,
+        "lastMonth": 25183
       },
       "voteCount": 0,
       "existingPluginSlug": "k8s-pod"
@@ -1464,9 +1465,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-k8sdataservice/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-k8sdataservice",
       "downloads": {
-        "lastDay": 6,
-        "lastWeek": 59,
-        "lastMonth": 258
+        "lastDay": 17,
+        "lastWeek": 37,
+        "lastMonth": 179
       },
       "voteCount": 0,
       "existingPluginSlug": "k8sdataservice"
@@ -1480,9 +1481,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-mmcloud/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-mmcloud",
       "downloads": {
-        "lastDay": 9,
-        "lastWeek": 136,
-        "lastMonth": 403
+        "lastDay": 1,
+        "lastWeek": 44,
+        "lastMonth": 263
       },
       "voteCount": 0,
       "existingPluginSlug": "mmcloud"
@@ -1496,9 +1497,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-memray/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-memray",
       "downloads": {
-        "lastDay": 4,
-        "lastWeek": 81,
-        "lastMonth": 258
+        "lastDay": 1,
+        "lastWeek": 30,
+        "lastMonth": 177
       },
       "voteCount": 0,
       "existingPluginSlug": "memray"
@@ -1512,9 +1513,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-modin/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-modin",
       "downloads": {
-        "lastDay": 14,
-        "lastWeek": 321,
-        "lastMonth": 536
+        "lastDay": 7,
+        "lastWeek": 49,
+        "lastMonth": 454
       },
       "voteCount": 0,
       "existingPluginSlug": "modin"
@@ -1528,9 +1529,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-neptune/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-neptune",
       "downloads": {
-        "lastDay": 0,
-        "lastWeek": 57,
-        "lastMonth": 247
+        "lastDay": 2,
+        "lastWeek": 19,
+        "lastMonth": 148
       },
       "voteCount": 0,
       "existingPluginSlug": "neptune"
@@ -1544,9 +1545,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-onnxpytorch/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-onnx-pytorch",
       "downloads": {
-        "lastDay": 7,
-        "lastWeek": 170,
-        "lastMonth": 442
+        "lastDay": 37,
+        "lastWeek": 66,
+        "lastMonth": 386
       },
       "voteCount": 0,
       "existingPluginSlug": "onnx-pytorch"
@@ -1560,9 +1561,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-onnxscikitlearn/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-onnx-scikitlearn",
       "downloads": {
-        "lastDay": 1,
-        "lastWeek": 164,
-        "lastMonth": 493
+        "lastDay": 2,
+        "lastWeek": 24,
+        "lastMonth": 284
       },
       "voteCount": 0,
       "existingPluginSlug": "onnx-scikitlearn"
@@ -1577,8 +1578,8 @@
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-onnx-tensorflow",
       "downloads": {
         "lastDay": 2,
-        "lastWeek": 119,
-        "lastMonth": 306
+        "lastWeek": 69,
+        "lastMonth": 251
       },
       "voteCount": 0,
       "existingPluginSlug": "onnx-tensorflow"
@@ -1592,9 +1593,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-openai/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-openai",
       "downloads": {
-        "lastDay": 8,
-        "lastWeek": 172,
-        "lastMonth": 610
+        "lastDay": 33,
+        "lastWeek": 99,
+        "lastMonth": 548
       },
       "voteCount": 0,
       "existingPluginSlug": "openai"
@@ -1608,9 +1609,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-optuna/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-optuna",
       "downloads": {
-        "lastDay": 10,
-        "lastWeek": 313,
-        "lastMonth": 2003
+        "lastDay": 6,
+        "lastWeek": 342,
+        "lastMonth": 1841
       },
       "voteCount": 0,
       "existingPluginSlug": "optuna"
@@ -1624,9 +1625,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-perian_job/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-perian",
       "downloads": {
-        "lastDay": 0,
-        "lastWeek": 61,
-        "lastMonth": 234
+        "lastDay": 1,
+        "lastWeek": 19,
+        "lastMonth": 137
       },
       "voteCount": 0,
       "existingPluginSlug": "perian"
@@ -1640,9 +1641,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-sleep/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-sleep",
       "downloads": {
-        "lastDay": 0,
-        "lastWeek": 15,
-        "lastMonth": 187
+        "lastDay": 1,
+        "lastWeek": 13,
+        "lastMonth": 87
       },
       "voteCount": 0,
       "existingPluginSlug": "sleep"
@@ -1656,9 +1657,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-sqlalchemy/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-sqlalchemy",
       "downloads": {
-        "lastDay": 8,
-        "lastWeek": 385,
-        "lastMonth": 2531
+        "lastDay": 15,
+        "lastWeek": 92,
+        "lastMonth": 1001
       },
       "voteCount": 0,
       "existingPluginSlug": "sqlalchemy"
@@ -1672,9 +1673,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-vaex/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-vaex",
       "downloads": {
-        "lastDay": 0,
-        "lastWeek": 142,
-        "lastMonth": 321
+        "lastDay": 2,
+        "lastWeek": 23,
+        "lastMonth": 232
       },
       "voteCount": 0,
       "existingPluginSlug": "vaex"
@@ -1688,9 +1689,9 @@
       "pypiUrl": "https://pypi.org/project/flytekitplugins-whylogs/",
       "githubUrl": "https://github.com/flyteorg/flytekit/tree/master/plugins/flytekit-whylogs",
       "downloads": {
-        "lastDay": 1,
-        "lastWeek": 737,
-        "lastMonth": 3449
+        "lastDay": 11,
+        "lastWeek": 259,
+        "lastMonth": 2375
       },
       "voteCount": 0,
       "existingPluginSlug": "whylogs"
